@@ -8,7 +8,12 @@ description: Review code against the issue and acceptance criteria using the ups
 Always applies to every change before approval.
 
 ## 0. Gate: model and context
-1. Read `.ai/metadata.md`. The reviewer model must differ from the dev model and have the same or higher reasoning level. If it does not, stop and hand the review to a qualifying model (when delegating to a sub-agent, set its model explicitly from the metadata). Record the reviewer model and reasoning level in the metadata.
+1. Read `.ai/metadata.md`. The reviewer model must differ from the dev model and have the same or higher reasoning level.
+   - **Choose the reviewer yourself; do not ask the user.** Pick from the models available to you (for a sub-agent, the `model` choices of the task tool) the strongest one that is not the dev model. Prefer a different model family, then the highest reasoning effort it supports.
+   - If the dev model is unknown, treat your own model family as the dev model and pick a different family.
+   - Set the choice explicitly on the review sub-agent (`model`, `reasoning_effort`). This overrides any default that leaves them unset.
+   - If no qualifying model exists, stop and tell the user; never review your own work.
+   - Record the dev model, the reviewer model and the reasoning levels in the metadata before reviewing.
 2. Read the PR, the linked issue and its acceptance criteria (AC). The AC are the review contract.
 
 ## 1. Baseline (inject first)
