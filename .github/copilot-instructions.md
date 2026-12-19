@@ -1,6 +1,6 @@
 # Developing this repository (agents-rules-and-skills)
 
-This repo is the `km-agents` plugin. Changing it changes how every project behaves, so it follows its own rules.
+This repo is the `km-agents` plugin. Changing it changes how every project behaves, so it follows its own rules. **These rules apply only when editing files in this repository**, not in projects that merely have it open as a workspace folder.
 
 ## Every change must
 1. **Bump `version` in [plugin.json](../plugin.json)** (semver) in the same PR as the change. No change is pushed without a bump.
