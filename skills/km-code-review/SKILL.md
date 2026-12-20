@@ -11,7 +11,8 @@ Always applies to every change before approval.
 1. Read `.ai/metadata.md`. The reviewer model must differ from the dev model and have the same or higher reasoning level.
    - **Choose the reviewer yourself; do not ask the user.** Pick from the models available to you (for a sub-agent, the `model` choices of the task tool) the strongest one that is not the dev model. Prefer a different model family, then the highest reasoning effort it supports.
    - If the dev model is unknown, treat your own model family as the dev model and pick a different family.
-   - Set the choice explicitly on the review sub-agent (`model`, `reasoning_effort`). This overrides any default that leaves them unset.
+   - Set the choice explicitly on the review sub-agent (`model`, `reasoning_effort`). This overrides any default that leaves them unset. State the dev model and the chosen reviewer in the sub-agent's prompt.
+   - A reviewer launched this way, whose model differs from the stated dev model, reviews directly and does not choose again.
    - If no qualifying model exists, stop and tell the user; never review your own work.
    - Record the dev model, the reviewer model and the reasoning levels in the metadata before reviewing.
 2. Read the PR, the linked issue and its acceptance criteria (AC). The AC are the review contract.

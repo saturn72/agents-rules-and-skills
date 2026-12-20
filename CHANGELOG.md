@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 - 2026-12-20
+- km-code-review: the orchestrator states dev model and reviewer in the sub-agent prompt; a launched reviewer reviews directly.
+- Repo rules: `main` overrides `develop` here; documented per-install update steps.
+
 ## 0.2.1 - 2026-12-20
 - Clarified that the repo's own development rules apply only when editing this repo.
 
