@@ -40,5 +40,5 @@ Always applies. Nothing is built, reviewed or tested without a planned, approved
 For each step, present the plan (goal, AC, tasks, risks, test approach, model assignment), fix what the user raises, and iterate until approved. The user may approve the whole plan or a single step; work only on approved steps. Ask the user one question at a time when something conflicts or is unclear.
 
 ## KM overrides (these win over the baseline)
-- The plan states the dev, test and review model and reasoning level (see `.ai/metadata.md`).
+- The plan states the dev, test and review model and reasoning level (see `.ai/metadata.md`); the agent picks the reviewer per `km-code-review` section 0 without asking the user.
 - Tests are planned with the story: AC to unit tests first, integration tests only for what units cannot prove.
