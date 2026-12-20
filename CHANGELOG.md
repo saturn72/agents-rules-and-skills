@@ -1,7 +1,7 @@
 # Changelog
 
-## 0.2.2 - 2026-12-20
-- km-code-review: the orchestrator states dev model and reviewer in the sub-agent prompt; a launched reviewer reviews directly.
+## 0.3.0 - 2026-12-20
+- km-code-review: the orchestrator states dev model and reviewer in the sub-agent prompt; a launched reviewer reviews directly; an unknown dev model is stated as the orchestrator's own model.
 - Repo rules: `main` overrides `develop` here; documented per-install update steps.
 
 ## 0.2.1 - 2026-12-20

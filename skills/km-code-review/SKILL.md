@@ -10,7 +10,7 @@ Always applies to every change before approval.
 ## 0. Gate: model and context
 1. Read `.ai/metadata.md`. The reviewer model must differ from the dev model and have the same or higher reasoning level.
    - **Choose the reviewer yourself; do not ask the user.** Pick from the models available to you (for a sub-agent, the `model` choices of the task tool) the strongest one that is not the dev model. Prefer a different model family, then the highest reasoning effort it supports.
-   - If the dev model is unknown, treat your own model family as the dev model and pick a different family.
+   - If the dev model is unknown, state your own model as the assumed dev model and pick a different family.
    - Set the choice explicitly on the review sub-agent (`model`, `reasoning_effort`). This overrides any default that leaves them unset. State the dev model and the chosen reviewer in the sub-agent's prompt.
    - A reviewer launched this way, whose model differs from the stated dev model, reviews directly and does not choose again.
    - If no qualifying model exists, stop and tell the user; never review your own work.
